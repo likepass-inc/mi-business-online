@@ -1,0 +1,1011 @@
+{
+  "monthKey": "2026-11",
+  "yoyMonthKey": "2025-11",
+  "yoyKpis": [
+    {
+      "id": "gsc_clicks",
+      "label": "GSC クリック",
+      "current": 57800,
+      "previous": 77169,
+      "percentChange": -25.099457035856364,
+      "format": "number"
+    },
+    {
+      "id": "gsc_impressions",
+      "label": "GSC インプレッション",
+      "current": 1869157,
+      "previous": 2279826,
+      "percentChange": -18.013172935127507,
+      "format": "number"
+    },
+    {
+      "id": "sessions",
+      "label": "セッション",
+      "current": 171873,
+      "previous": 174522,
+      "percentChange": -1.51786021246605,
+      "format": "number"
+    },
+    {
+      "id": "transactions",
+      "label": "購入完了",
+      "current": 13292,
+      "previous": 10424,
+      "percentChange": 27.513430544896394,
+      "format": "number"
+    },
+    {
+      "id": "revenue",
+      "label": "売上",
+      "current": 765942319,
+      "previous": 608788723,
+      "percentChange": 25.814143735379275,
+      "format": "currency"
+    },
+    {
+      "id": "cvr",
+      "label": "CVR",
+      "current": 7.73,
+      "previous": 5.97,
+      "percentChange": 29.480737018425472,
+      "format": "percent"
+    }
+  ],
+  "trends": [
+    {
+      "monthKey": "2025-11",
+      "label": "2025/11",
+      "gsc": {
+        "clicks": 77169,
+        "impressions": 2279826,
+        "averageCtr": 3.38,
+        "averagePosition": 5.36
+      },
+      "ga4": {
+        "sessions": 174522,
+        "users": 133684,
+        "pageViews": 1268756,
+        "transactions": 10424,
+        "revenue": 608788723,
+        "conversionRate": 5.97
+      }
+    },
+    {
+      "monthKey": "2025-12",
+      "label": "2025/12",
+      "gsc": {
+        "clicks": 98870,
+        "impressions": 3663892,
+        "averageCtr": 2.7,
+        "averagePosition": 5.06
+      },
+      "ga4": {
+        "sessions": 206425,
+        "users": 167885,
+        "pageViews": 895472,
+        "transactions": 5491,
+        "revenue": 226163732,
+        "conversionRate": 2.66
+      }
+    },
+    {
+      "monthKey": "2026-01",
+      "label": "2026/01",
+      "gsc": {
+        "clicks": 73885,
+        "impressions": 3198711,
+        "averageCtr": 2.31,
+        "averagePosition": 4.77
+      },
+      "ga4": {
+        "sessions": 125366,
+        "users": 104637,
+        "pageViews": 327630,
+        "transactions": 385,
+        "revenue": 13909838,
+        "conversionRate": 0.31
+      }
+    },
+    {
+      "monthKey": "2026-02",
+      "label": "2026/02",
+      "gsc": {
+        "clicks": 73826,
+        "impressions": 2538556,
+        "averageCtr": 2.91,
+        "averagePosition": 5.29
+      },
+      "ga4": {
+        "sessions": 224096,
+        "users": 206025,
+        "pageViews": 485144,
+        "transactions": 389,
+        "revenue": 11322589,
+        "conversionRate": 0.17
+      }
+    },
+    {
+      "monthKey": "2026-03",
+      "label": "2026/03",
+      "gsc": {
+        "clicks": 101333,
+        "impressions": 3615913,
+        "averageCtr": 2.8,
+        "averagePosition": 4.87
+      },
+      "ga4": {
+        "sessions": 159560,
+        "users": 141258,
+        "pageViews": 411716,
+        "transactions": 567,
+        "revenue": 15515215,
+        "conversionRate": 0.36
+      }
+    },
+    {
+      "monthKey": "2026-04",
+      "label": "2026/04",
+      "gsc": {
+        "clicks": 74900,
+        "impressions": 2273187,
+        "averageCtr": 3.29,
+        "averagePosition": 5.67
+      },
+      "ga4": {
+        "sessions": 118626,
+        "users": 98904,
+        "pageViews": 317708,
+        "transactions": 380,
+        "revenue": 12288860,
+        "conversionRate": 0.32
+      }
+    },
+    {
+      "monthKey": "2026-05",
+      "label": "2026/05",
+      "gsc": {
+        "clicks": 73967,
+        "impressions": 1855718,
+        "averageCtr": 3.99,
+        "averagePosition": 7.51
+      },
+      "ga4": {
+        "sessions": 122751,
+        "users": 101507,
+        "pageViews": 509064,
+        "transactions": 1097,
+        "revenue": 48827480,
+        "conversionRate": 0.89
+      }
+    },
+    {
+      "monthKey": "2026-06",
+      "label": "2026/06",
+      "gsc": {
+        "clicks": 89061,
+        "impressions": 2274798,
+        "averageCtr": 3.92,
+        "averagePosition": 7.28
+      },
+      "ga4": {
+        "sessions": 162252,
+        "users": 124810,
+        "pageViews": 1295848,
+        "transactions": 9528,
+        "revenue": 554851174,
+        "conversionRate": 5.87
+      }
+    },
+    {
+      "monthKey": "2026-07",
+      "label": "2026/07",
+      "gsc": {
+        "clicks": 92438,
+        "impressions": 2499338,
+        "averageCtr": 3.7,
+        "averagePosition": 7.02
+      },
+      "ga4": {
+        "sessions": 308660,
+        "users": 270908,
+        "pageViews": 1398320,
+        "transactions": 7615,
+        "revenue": 295792339,
+        "conversionRate": 2.47
+      }
+    },
+    {
+      "monthKey": "2026-08",
+      "label": "2026/08",
+      "gsc": {
+        "clicks": 70893,
+        "impressions": 2069964,
+        "averageCtr": 3.42,
+        "averagePosition": 7.38
+      },
+      "ga4": {
+        "sessions": 146478,
+        "users": 125037,
+        "pageViews": 544902,
+        "transactions": 982,
+        "revenue": 23938073,
+        "conversionRate": 0.67
+      }
+    },
+    {
+      "monthKey": "2026-09",
+      "label": "2026/09",
+      "gsc": {
+        "clicks": 53033,
+        "impressions": 1449313,
+        "averageCtr": 3.66,
+        "averagePosition": 7.45
+      },
+      "ga4": {
+        "sessions": 141726,
+        "users": 128861,
+        "pageViews": 448570,
+        "transactions": 505,
+        "revenue": 21481978,
+        "conversionRate": 0.36
+      }
+    },
+    {
+      "monthKey": "2026-10",
+      "label": "2026/10",
+      "gsc": {
+        "clicks": 46692,
+        "impressions": 1313981,
+        "averageCtr": 3.55,
+        "averagePosition": 7.48
+      },
+      "ga4": {
+        "sessions": 105240,
+        "users": 88389,
+        "pageViews": 525201,
+        "transactions": 1133,
+        "revenue": 68446683,
+        "conversionRate": 1.08
+      }
+    },
+    {
+      "monthKey": "2026-11",
+      "label": "2026/11",
+      "gsc": {
+        "clicks": 57800,
+        "impressions": 1869157,
+        "averageCtr": 3.09,
+        "averagePosition": 7.34
+      },
+      "ga4": {
+        "sessions": 171873,
+        "users": 131078,
+        "pageViews": 1622629,
+        "transactions": 13292,
+        "revenue": 765942319,
+        "conversionRate": 7.73
+      }
+    }
+  ],
+  "funnel": {
+    "current": {
+      "steps": [
+        {
+          "id": "site_sessions",
+          "label": "サイトセッション",
+          "value": 171873,
+          "continueRate": 100,
+          "dropoffRate": 0
+        },
+        {
+          "id": "organic_sessions",
+          "label": "Organic Search",
+          "value": 92159,
+          "continueRate": 53.620405764721625,
+          "dropoffRate": 46.379594235278375
+        },
+        {
+          "id": "magazine_sessions",
+          "label": "マガジン閲覧",
+          "value": 54082,
+          "continueRate": 58.68336244967936,
+          "dropoffRate": 41.31663755032064
+        },
+        {
+          "id": "shop_sessions",
+          "label": "ショップ閲覧",
+          "value": 492002,
+          "continueRate": 909.7333678488221,
+          "dropoffRate": -809.7333678488221
+        },
+        {
+          "id": "add_to_cart",
+          "label": "カート追加",
+          "value": 0,
+          "continueRate": 0,
+          "dropoffRate": 100
+        },
+        {
+          "id": "purchase",
+          "label": "購入完了",
+          "value": 12344,
+          "continueRate": 0,
+          "dropoffRate": 0
+        }
+      ],
+      "overallConversionRate": 7.182047209276616
+    },
+    "yearAgo": {
+      "steps": [
+        {
+          "id": "site_sessions",
+          "label": "サイトセッション",
+          "value": 174522,
+          "continueRate": 100,
+          "dropoffRate": 0
+        },
+        {
+          "id": "organic_sessions",
+          "label": "Organic Search",
+          "value": 115250,
+          "continueRate": 66.03751962503294,
+          "dropoffRate": 33.96248037496705
+        },
+        {
+          "id": "magazine_sessions",
+          "label": "マガジン閲覧",
+          "value": 81599,
+          "continueRate": 70.80173535791758,
+          "dropoffRate": 29.198264642082428
+        },
+        {
+          "id": "shop_sessions",
+          "label": "ショップ閲覧",
+          "value": 467900,
+          "continueRate": 573.4138898761014,
+          "dropoffRate": -473.4138898761014
+        },
+        {
+          "id": "add_to_cart",
+          "label": "カート追加",
+          "value": 0,
+          "continueRate": 0,
+          "dropoffRate": 100
+        },
+        {
+          "id": "purchase",
+          "label": "購入完了",
+          "value": 9959,
+          "continueRate": 0,
+          "dropoffRate": 0
+        }
+      ],
+      "overallConversionRate": 5.706443886730613
+    }
+  },
+  "aiSearch": {
+    "current": {
+      "startYmd": "2026-11-01",
+      "endYmd": "2026-11-30",
+      "label": "2026/11/01 〜 2026/11/30",
+      "totalSearches": 1818,
+      "uniqueQueries": 1123,
+      "avgKnowledge": 9.77117711771177,
+      "avgProducts": 9.790429042904291,
+      "topQueries": [
+        {
+          "query_text": "お歳暮",
+          "cnt": 45
+        },
+        {
+          "query_text": "ビール",
+          "cnt": 32
+        },
+        {
+          "query_text": "加島屋いくら",
+          "cnt": 18
+        },
+        {
+          "query_text": "ヨックモック",
+          "cnt": 15
+        },
+        {
+          "query_text": "お菓子",
+          "cnt": 13
+        },
+        {
+          "query_text": "コーヒー",
+          "cnt": 12
+        },
+        {
+          "query_text": "おせち",
+          "cnt": 11
+        },
+        {
+          "query_text": "送料無料",
+          "cnt": 11
+        },
+        {
+          "query_text": "のし",
+          "cnt": 10
+        },
+        {
+          "query_text": "とらや",
+          "cnt": 10
+        }
+      ],
+      "zeroHitQueries": [
+        {
+          "query_text": "加島屋いくら",
+          "cnt": 18
+        },
+        {
+          "query_text": "お魚",
+          "cnt": 6
+        },
+        {
+          "query_text": "加島屋鮭いくら",
+          "cnt": 5
+        },
+        {
+          "query_text": "アドレス帳ページはどこ",
+          "cnt": 5
+        },
+        {
+          "query_text": "鈴懸",
+          "cnt": 5
+        },
+        {
+          "query_text": "生ウニ",
+          "cnt": 5
+        },
+        {
+          "query_text": "49日過ぎてのお返",
+          "cnt": 4
+        },
+        {
+          "query_text": "アサヒファミリーセット",
+          "cnt": 4
+        },
+        {
+          "query_text": "かじまや",
+          "cnt": 3
+        },
+        {
+          "query_text": "エビス4種セット",
+          "cnt": 3
+        }
+      ],
+      "ga4": {
+        "ok": true,
+        "status": "ok",
+        "weekStartYmd": "2026-11-01",
+        "weekEndYmd": "2026-11-30",
+        "audienceName": "SiteSearch_Submit_30d",
+        "events": {
+          "open": {
+            "eventCount": 0,
+            "totalUsers": 0
+          },
+          "submit": {
+            "eventCount": 1564,
+            "totalUsers": 759
+          },
+          "resultClick": {
+            "eventCount": 610,
+            "totalUsers": 263
+          },
+          "productClick": {
+            "eventCount": 542,
+            "totalUsers": 218
+          }
+        },
+        "contribution": {
+          "startDate": "2026-11-01",
+          "endDate": "2026-11-30",
+          "total": {
+            "sessions": 171873,
+            "purchaseRevenue": 765942319.0009488,
+            "ecommercePurchases": 12352,
+            "totalPurchasers": 6596,
+            "activeUsers": 131078
+          },
+          "searchUsers": {
+            "sessions": 3029,
+            "purchaseRevenue": 44789508.00054,
+            "ecommercePurchases": 745,
+            "totalPurchasers": 314,
+            "activeUsers": 834
+          },
+          "totalUserPurchaseRate": 0.05032118280718351,
+          "searchUserPurchaseRate": 0.3764988009592326,
+          "cvSharePercent": 5.847634591983489,
+          "contributionAvailable": true,
+          "attributionWindowDays": 30,
+          "contributionMethod": "audience_30d"
+        },
+        "daily": [
+          {
+            "date": "2026-11-01",
+            "submit": 21,
+            "productClick": 6,
+            "revenue": 601984.999988,
+            "searchRevenue": 201470.999927
+          },
+          {
+            "date": "2026-11-02",
+            "submit": 37,
+            "productClick": 14,
+            "revenue": 11928998.999892,
+            "searchRevenue": 115196.999873
+          },
+          {
+            "date": "2026-11-03",
+            "submit": 16,
+            "productClick": 3,
+            "revenue": 1126267.0000780001,
+            "searchRevenue": 343200.000015
+          },
+          {
+            "date": "2026-11-04",
+            "submit": 44,
+            "productClick": 14,
+            "revenue": 19079996.002765,
+            "searchRevenue": 2698249.000103
+          },
+          {
+            "date": "2026-11-05",
+            "submit": 65,
+            "productClick": 24,
+            "revenue": 26103691.000338,
+            "searchRevenue": 2261506.99942
+          },
+          {
+            "date": "2026-11-06",
+            "submit": 57,
+            "productClick": 16,
+            "revenue": 18295741.998749,
+            "searchRevenue": 517172.0000680001
+          },
+          {
+            "date": "2026-11-07",
+            "submit": 22,
+            "productClick": 6,
+            "revenue": 4815516.999698,
+            "searchRevenue": 383806.99977600004
+          },
+          {
+            "date": "2026-11-08",
+            "submit": 8,
+            "productClick": 1,
+            "revenue": 447656.00014799996,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2026-11-09",
+            "submit": 55,
+            "productClick": 14,
+            "revenue": 31606542.996214002,
+            "searchRevenue": 3872518.0001290003
+          },
+          {
+            "date": "2026-11-10",
+            "submit": 68,
+            "productClick": 33,
+            "revenue": 30140336.996613998,
+            "searchRevenue": 2028575.9997740004
+          },
+          {
+            "date": "2026-11-11",
+            "submit": 84,
+            "productClick": 63,
+            "revenue": 29785764.000246,
+            "searchRevenue": 2261660.000241
+          },
+          {
+            "date": "2026-11-12",
+            "submit": 111,
+            "productClick": 46,
+            "revenue": 36198614.999028996,
+            "searchRevenue": 2907188.000015
+          },
+          {
+            "date": "2026-11-13",
+            "submit": 66,
+            "productClick": 29,
+            "revenue": 41293921.000592,
+            "searchRevenue": 2650194.99979
+          },
+          {
+            "date": "2026-11-14",
+            "submit": 37,
+            "productClick": 6,
+            "revenue": 4732120.9998429995,
+            "searchRevenue": 34845.000060000006
+          },
+          {
+            "date": "2026-11-15",
+            "submit": 30,
+            "productClick": 9,
+            "revenue": 2628627.0005510002,
+            "searchRevenue": 188959.99988299998
+          },
+          {
+            "date": "2026-11-16",
+            "submit": 54,
+            "productClick": 21,
+            "revenue": 45175065.999579,
+            "searchRevenue": 1723797.0004170001
+          },
+          {
+            "date": "2026-11-17",
+            "submit": 68,
+            "productClick": 23,
+            "revenue": 50488533.000439,
+            "searchRevenue": 2321228.9998439993
+          },
+          {
+            "date": "2026-11-18",
+            "submit": 79,
+            "productClick": 30,
+            "revenue": 53629808.999037996,
+            "searchRevenue": 4490681.999508
+          },
+          {
+            "date": "2026-11-19",
+            "submit": 78,
+            "productClick": 38,
+            "revenue": 50391434.003956005,
+            "searchRevenue": 3079565.000499999
+          },
+          {
+            "date": "2026-11-20",
+            "submit": 62,
+            "productClick": 15,
+            "revenue": 50927695.999316,
+            "searchRevenue": 1970368.0001200002
+          },
+          {
+            "date": "2026-11-21",
+            "submit": 23,
+            "productClick": 3,
+            "revenue": 7785502.999839,
+            "searchRevenue": 214226.00004
+          },
+          {
+            "date": "2026-11-22",
+            "submit": 24,
+            "productClick": 22,
+            "revenue": 3052128.000333,
+            "searchRevenue": 111902.000019
+          },
+          {
+            "date": "2026-11-23",
+            "submit": 30,
+            "productClick": 9,
+            "revenue": 3868759.0002470003,
+            "searchRevenue": 444465.9999810001
+          },
+          {
+            "date": "2026-11-24",
+            "submit": 58,
+            "productClick": 13,
+            "revenue": 50839556.000379,
+            "searchRevenue": 3232934.000297998
+          },
+          {
+            "date": "2026-11-25",
+            "submit": 87,
+            "productClick": 14,
+            "revenue": 53094481.00225,
+            "searchRevenue": 1462931.9999959997
+          },
+          {
+            "date": "2026-11-26",
+            "submit": 67,
+            "productClick": 12,
+            "revenue": 55225570.996293,
+            "searchRevenue": 2111764.999757
+          },
+          {
+            "date": "2026-11-27",
+            "submit": 84,
+            "productClick": 26,
+            "revenue": 40374584.001882,
+            "searchRevenue": 919165.9999730001
+          },
+          {
+            "date": "2026-11-28",
+            "submit": 42,
+            "productClick": 11,
+            "revenue": 6094762.999044,
+            "searchRevenue": 189634.99993800002
+          },
+          {
+            "date": "2026-11-29",
+            "submit": 31,
+            "productClick": 11,
+            "revenue": 2837701.9988760003,
+            "searchRevenue": 3078.000027
+          },
+          {
+            "date": "2026-11-30",
+            "submit": 56,
+            "productClick": 10,
+            "revenue": 33370953.004664,
+            "searchRevenue": 2049218.001048
+          }
+        ]
+      }
+    },
+    "yearAgo": {
+      "startYmd": "2025-11-01",
+      "endYmd": "2025-11-30",
+      "label": "2025/11/01 〜 2025/11/30",
+      "totalSearches": 0,
+      "uniqueQueries": 0,
+      "avgKnowledge": 0,
+      "avgProducts": 0,
+      "topQueries": [],
+      "zeroHitQueries": [],
+      "ga4": {
+        "ok": true,
+        "status": "ok",
+        "weekStartYmd": "2025-11-01",
+        "weekEndYmd": "2025-11-30",
+        "audienceName": "SiteSearch_Submit_30d",
+        "events": {
+          "open": {
+            "eventCount": 0,
+            "totalUsers": 0
+          },
+          "submit": {
+            "eventCount": 0,
+            "totalUsers": 0
+          },
+          "resultClick": {
+            "eventCount": 0,
+            "totalUsers": 0
+          },
+          "productClick": null
+        },
+        "contribution": {
+          "startDate": "2025-11-01",
+          "endDate": "2025-11-30",
+          "total": {
+            "sessions": 174522,
+            "purchaseRevenue": 608788722.9959518,
+            "ecommercePurchases": 9959,
+            "totalPurchasers": 5150,
+            "activeUsers": 133684
+          },
+          "searchUsers": {
+            "sessions": 0,
+            "purchaseRevenue": 0,
+            "ecommercePurchases": 0,
+            "totalPurchasers": 0,
+            "activeUsers": 0
+          },
+          "totalUserPurchaseRate": 0.038523682714460966,
+          "searchUserPurchaseRate": null,
+          "cvSharePercent": null,
+          "contributionAvailable": false,
+          "attributionWindowDays": 30,
+          "contributionMethod": "audience_30d"
+        },
+        "daily": [
+          {
+            "date": "2025-11-01",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 1752166.999837,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-02",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 711911.999828,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-03",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 1045103.000209,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-04",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 12959445.000429,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-05",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 18812981.999964,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-06",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 17529880.999377,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-07",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 21406034.000983,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-08",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 1653112.999889,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-09",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 1763197.999195,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-10",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 19963836.00007,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-11",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 22900284.999104,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-12",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 24471511.000801,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-13",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 29266478.000356,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-14",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 28046204.997864,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-15",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 7504958.001124,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-16",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 2280450.999762,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-17",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 36998726.004526004,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-18",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 45997154.99689,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-19",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 39308186.998899,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-20",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 39115563.998538,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-21",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 38772369.9998,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-22",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 9592096.999726001,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-23",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 3354953.9996180004,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-24",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 3400779.00038,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-25",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 44284830.005074,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-26",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 48010922.003859,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-27",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 33208743.997984,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-28",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 43648201.992025,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-29",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 6435481.000047,
+            "searchRevenue": 0
+          },
+          {
+            "date": "2025-11-30",
+            "submit": 0,
+            "productClick": 0,
+            "revenue": 4593152.999861,
+            "searchRevenue": 0
+          }
+        ]
+      }
+    }
+  }
+}
