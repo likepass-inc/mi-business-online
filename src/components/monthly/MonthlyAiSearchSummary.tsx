@@ -65,7 +65,7 @@ function KpiBarChart({
           <XAxis dataKey="name" tick={{ fontSize: 11, fill: '#666' }} />
           <YAxis tick={{ fontSize: 11, fill: '#666' }} width={40} />
           <Tooltip formatter={(value: number) => value.toLocaleString()} />
-          <Bar dataKey="value" name={label}>
+          <Bar dataKey="value" name={label} isAnimationActive={false}>
             {data.map((entry) => (
               <Cell key={entry.name} fill={entry.fill} />
             ))}
@@ -183,6 +183,7 @@ export default function MonthlyAiSearchSummary({
                     innerRadius={55}
                     outerRadius={85}
                     paddingAngle={2}
+                    isAnimationActive={false}
                   >
                     {shareData.map((entry) => (
                       <Cell key={entry.name} fill={entry.fill} />
@@ -210,7 +211,7 @@ export default function MonthlyAiSearchSummary({
                 width={40}
               />
               <Tooltip formatter={(value: number) => value.toLocaleString()} />
-              <Bar dataKey="searches" name="検索数" fill="#111111">
+              <Bar dataKey="searches" name="検索数" fill="#111111" isAnimationActive={false}>
                 <LabelList
                   dataKey="searches"
                   position="top"

@@ -56,7 +56,7 @@ function TrendChart({
       )}
       <ResponsiveContainer width="100%" height={220}>
         {metric.kind === 'absolute' ? (
-          <BarChart data={data} margin={{ top: 8, right: 8, left: 8, bottom: 8 }}>
+          <BarChart data={data} margin={{ top: 8, right: 28, left: 8, bottom: 8 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#e5e5e5" />
             <XAxis dataKey="label" tick={{ fontSize: 10, fill: '#666' }} interval={2} />
             <YAxis
@@ -69,7 +69,7 @@ function TrendChart({
               labelFormatter={(label) => String(label)}
             />
             <Legend />
-            <Bar dataKey="value" name={metric.title}>
+            <Bar dataKey="value" name={metric.title} isAnimationActive={false}>
               {data.map((entry) => (
                 <Cell
                   key={entry.monthKey}
@@ -79,7 +79,7 @@ function TrendChart({
             </Bar>
           </BarChart>
         ) : (
-          <AreaChart data={data} margin={{ top: 8, right: 8, left: 8, bottom: 8 }}>
+          <AreaChart data={data} margin={{ top: 8, right: 28, left: 8, bottom: 8 }}>
             <defs>
               <linearGradient id={fillId} x1="0" y1="0" x2="0" y2="1">
                 <stop offset="0%" stopColor={color} stopOpacity={0.22} />
@@ -106,6 +106,7 @@ function TrendChart({
               stroke={color}
               strokeWidth={2}
               fill={`url(#${fillId})`}
+              isAnimationActive={false}
               dot={(props) => {
                 const { cx, cy, payload } = props
                 if (cx == null || cy == null) return null

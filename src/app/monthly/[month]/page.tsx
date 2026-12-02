@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import AppLayout from '@/components/layout/AppLayout'
 import MonthlyBreadcrumbs from '@/components/monthly/MonthlyBreadcrumbs'
+import MonthlyPdfLink from '@/components/monthly/MonthlyPdfLink'
 import PageHeader from '@/components/ui/PageHeader'
 import { mutedClass } from '@/components/ui/styles'
 import { getMonthlyReport, isValidMonthKey } from '@/lib/monthlyReports'
@@ -31,7 +32,9 @@ export default function MonthlyReportHubPage({ params }: PageProps) {
         <PageHeader
           title={`${meta.label} 月次レポート`}
           description={`分析期間 ${meta.periodStart}〜${meta.periodEnd}。前年同月比グラフ付き。データソースは ${sources} です。`}
-        />
+        >
+          <MonthlyPdfLink monthKey={meta.monthKey} />
+        </PageHeader>
 
         <nav aria-label="この月のレポート" className="grid gap-3">
           {sections.map((section) => (

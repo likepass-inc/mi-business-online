@@ -61,7 +61,7 @@ function FunnelColumn({
               return [value.toLocaleString(), '件数']
             }}
           />
-          <Bar dataKey="value" name="件数" fill="#111111" barSize={22} />
+          <Bar dataKey="value" name="件数" fill="#111111" barSize={22} isAnimationActive={false} />
         </BarChart>
       </ResponsiveContainer>
       <p className="m-0 text-sm text-muted">

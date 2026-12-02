@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation'
 import AppLayout from '@/components/layout/AppLayout'
 import MonthlyBreadcrumbs from '@/components/monthly/MonthlyBreadcrumbs'
+import MonthlyPdfLink from '@/components/monthly/MonthlyPdfLink'
 import MonthlySectionCharts from '@/components/monthly/MonthlySectionCharts'
 import MarkdownDocument from '@/components/ui/MarkdownDocument'
 import PageHeader from '@/components/ui/PageHeader'
@@ -30,7 +31,9 @@ export default function MonthlyReportSectionPage({ params }: PageProps) {
           ]}
         />
 
-        <PageHeader title={title} description={description} />
+        <PageHeader title={title} description={description}>
+          <MonthlyPdfLink monthKey={meta.monthKey} />
+        </PageHeader>
 
         <MonthlySectionCharts sectionId={sectionId} charts={charts} />
 
