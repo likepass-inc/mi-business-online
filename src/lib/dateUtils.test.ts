@@ -1,9 +1,15 @@
 import assert from 'node:assert/strict'
 import {
+  DASHBOARD_MAX_INCLUSIVE_DAYS,
+  dashboardRangeErrorMessage,
   getCalendarMonthPeriod,
+  getDashboardPresetRange,
   getLastDayOfCalendarMonth,
   getMonthlyCalendarPeriods,
   getMonthlySeoPeriod,
+  inclusiveDayCount,
+  shiftDate,
+  validateDashboardRange,
 } from './dateUtils'
 
 function test(name: string, fn: () => void) {
@@ -82,6 +88,40 @@ test('getMonthlyCalendarPeriods handles year boundary', () => {
     periods.map((p) => p.monthKey),
     ['2025-12', '2026-01', '2026-02']
   )
+})
+
+test('getDashboardPresetRange is inclusive and ends on the given day', () => {
+  const range = getDashboardPresetRange(30, '2026-12-02')
+  assert.equal(range.endDate, '2026-12-02')
+  assert.equal(range.startDate, '2026-11-03')
+  assert.equal(inclusiveDayCount(range.startDate, range.endDate), 30)
+})
+
+test('getDashboardPresetRange for 7 and 90 days stays on the calendar', () => {
+  assert.deepEqual(getDashboardPresetRange(7, '2026-12-02'), {
+    startDate: '2026-11-26',
+    endDate: '2026-12-02',
+  })
+  assert.equal(inclusiveDayCount('2026-09-04', '2026-12-02'), 90)
+  assert.equal(getDashboardPresetRange(90, '2026-12-02').startDate, '2026-09-04')
+})
+
+test('validateDashboardRange accepts a range inside 16 months ending today', () => {
+  assert.equal(validateDashboardRange('2026-06-01', '2026-08-31', '2026-12-02'), null)
+  assert.equal(validateDashboardRange('2026-12-02', '2026-12-02', '2026-12-02'), null)
+})
+
+test('validateDashboardRange rejects reversed, future, invalid, and over-long ranges', () => {
+  assert.equal(validateDashboardRange('2026-12-02', '2026-11-01', '2026-12-02'), 'order')
+  assert.equal(validateDashboardRange('2026-12-01', '2026-12-03', '2026-12-02'), 'future')
+  assert.equal(validateDashboardRange('2026-02-31', '2026-03-01', '2026-12-02'), 'invalid')
+  assert.equal(validateDashboardRange('', '2026-12-02', '2026-12-02'), 'invalid')
+
+  const today = '2026-12-02'
+  const maxStart = shiftDate(today, -(DASHBOARD_MAX_INCLUSIVE_DAYS - 1))
+  assert.equal(validateDashboardRange(maxStart, today, today), null)
+  assert.equal(validateDashboardRange(shiftDate(maxStart, -1), today, today), 'too_long')
+  assert.equal(dashboardRangeErrorMessage('too_long'), '期間は16ヶ月以内にしてください')
 })
 
 console.log('\nAll dateUtils tests passed.')

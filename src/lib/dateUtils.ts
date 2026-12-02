@@ -242,3 +242,70 @@ export function getMonthlyCalendarPeriods(
   }
   return periods
 }
+
+/** 数値分析のプリセット。直近 N 日（両端含む）。 */
+export const DASHBOARD_PRESET_DAYS = [7, 30, 90] as const
+
+/** Search Console の保持期間（約16ヶ月）に合わせた任意期間の上限（両端含む）。 */
+export const DASHBOARD_MAX_INCLUSIVE_DAYS = 488
+
+export type DashboardRangeError = 'invalid' | 'order' | 'future' | 'too_long'
+
+const YMD_PATTERN = /^\d{4}-\d{2}-\d{2}$/
+
+function isRealYmd(value: string): boolean {
+  if (!YMD_PATTERN.test(value)) return false
+  const parsed = new Date(`${value}T12:00:00Z`)
+  if (Number.isNaN(parsed.getTime())) return false
+  return parsed.toISOString().split('T')[0] === value
+}
+
+/** 両端を含む日数。開始が終了より後のときは負になる。 */
+export function inclusiveDayCount(startDate: string, endDate: string): number {
+  const start = new Date(`${startDate}T12:00:00Z`)
+  const end = new Date(`${endDate}T12:00:00Z`)
+  return Math.round((end.getTime() - start.getTime()) / (24 * 60 * 60 * 1000)) + 1
+}
+
+/**
+ * 数値分析の直近 N 日。終了日は日本時間の今日。
+ * `today` を渡すとテストから日付を固定できる。
+ */
+export function getDashboardPresetRange(
+  days: number,
+  today = getTodayJst()
+): { startDate: string; endDate: string } {
+  return {
+    startDate: shiftDate(today, -(days - 1)),
+    endDate: today,
+  }
+}
+
+/**
+ * 数値分析の任意期間。問題がなければ null。
+ * 終了日は日本時間の今日まで、期間は 488 日以内。
+ */
+export function validateDashboardRange(
+  startDate: string,
+  endDate: string,
+  today = getTodayJst()
+): DashboardRangeError | null {
+  if (!isRealYmd(startDate) || !isRealYmd(endDate)) return 'invalid'
+  if (startDate > endDate) return 'order'
+  if (endDate > today) return 'future'
+  if (inclusiveDayCount(startDate, endDate) > DASHBOARD_MAX_INCLUSIVE_DAYS) return 'too_long'
+  return null
+}
+
+export function dashboardRangeErrorMessage(error: DashboardRangeError): string {
+  switch (error) {
+    case 'invalid':
+      return '開始日と終了日を正しく入力してください'
+    case 'order':
+      return '開始日は終了日以前にしてください'
+    case 'future':
+      return '終了日は今日までにしてください'
+    case 'too_long':
+      return '期間は16ヶ月以内にしてください'
+  }
+}

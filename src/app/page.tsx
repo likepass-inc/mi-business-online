@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { FormEvent, useState } from 'react'
 import AppLayout from '@/components/layout/AppLayout'
 import KpiCards from '@/components/dashboard/KpiCards'
 import DynamicAdPurchases from '@/components/dashboard/DynamicAdPurchases'
@@ -13,23 +13,61 @@ import ContentPopularityAnalysis from '@/components/dashboard/ContentPopularityA
 import PageHeader from '@/components/ui/PageHeader'
 import SectionHeader from '@/components/ui/SectionHeader'
 import SegmentedControl from '@/components/ui/SegmentedControl'
+import Button from '@/components/ui/Button'
+import { errorBoxClass } from '@/components/ui/styles'
+import {
+  dashboardRangeErrorMessage,
+  getDashboardPresetRange,
+  getTodayJst,
+  validateDashboardRange,
+} from '@/lib/dateUtils'
 
-type PeriodKey = '7' | '30' | '90'
+type PresetKey = '7' | '30' | '90'
+type PeriodKey = PresetKey | 'custom'
 
-function periodToRange(key: PeriodKey) {
-  const days = Number(key)
-  const end = new Date().toISOString().split('T')[0]
-  const start = new Date(Date.now() - (days - 1) * 24 * 60 * 60 * 1000).toISOString().split('T')[0]
-  return { startDate: start, endDate: end }
+const PRESET_OPTIONS: { value: PresetKey; label: string }[] = [
+  { value: '7', label: '直近7日' },
+  { value: '30', label: '直近30日' },
+  { value: '90', label: '直近90日' },
+]
+
+function presetKeyForRange(range: { startDate: string; endDate: string }): PeriodKey {
+  const match = PRESET_OPTIONS.find((option) => {
+    const preset = getDashboardPresetRange(Number(option.value))
+    return preset.startDate === range.startDate && preset.endDate === range.endDate
+  })
+  return match ? match.value : 'custom'
 }
 
 export default function Home() {
+  const initialRange = getDashboardPresetRange(30)
   const [period, setPeriod] = useState<PeriodKey>('30')
-  const [dateRange, setDateRange] = useState(() => periodToRange('30'))
+  const [dateRange, setDateRange] = useState(initialRange)
+  const [draftStart, setDraftStart] = useState(initialRange.startDate)
+  const [draftEnd, setDraftEnd] = useState(initialRange.endDate)
+  const [rangeError, setRangeError] = useState<string | null>(null)
+  const today = getTodayJst()
 
-  const handlePeriodChange = (key: PeriodKey) => {
+  const handlePeriodChange = (key: PresetKey) => {
+    const range = getDashboardPresetRange(Number(key))
     setPeriod(key)
-    setDateRange(periodToRange(key))
+    setDateRange(range)
+    setDraftStart(range.startDate)
+    setDraftEnd(range.endDate)
+    setRangeError(null)
+  }
+
+  const handleSearch = (event: FormEvent) => {
+    event.preventDefault()
+    const error = validateDashboardRange(draftStart, draftEnd, today)
+    if (error) {
+      setRangeError(dashboardRangeErrorMessage(error))
+      return
+    }
+    const next = { startDate: draftStart, endDate: draftEnd }
+    setDateRange(next)
+    setPeriod(presetKeyForRange(next))
+    setRangeError(null)
   }
 
   return (
@@ -39,16 +77,43 @@ export default function Home() {
           title="数値分析"
           description="GA4 と Search Console の主要指標です。"
         >
-          <SegmentedControl
+          <SegmentedControl<PeriodKey>
             ariaLabel="集計期間"
             value={period}
-            onChange={handlePeriodChange}
-            options={[
-              { value: '7', label: '直近7日' },
-              { value: '30', label: '直近30日' },
-              { value: '90', label: '直近90日' },
-            ]}
+            onChange={(key) => {
+              if (key === 'custom') return
+              handlePeriodChange(key)
+            }}
+            options={PRESET_OPTIONS}
           />
+          <form className="flex flex-wrap items-end gap-3" onSubmit={handleSearch}>
+            <label className="grid gap-1 text-sm text-ink">
+              開始
+              <input
+                type="date"
+                name="start"
+                value={draftStart}
+                max={today}
+                onChange={(event) => setDraftStart(event.target.value)}
+                className="px-3 py-2.5 border border-[#ccc] rounded-admin bg-white text-ink focus:outline-none focus:border-accent"
+                required
+              />
+            </label>
+            <label className="grid gap-1 text-sm text-ink">
+              終了
+              <input
+                type="date"
+                name="end"
+                value={draftEnd}
+                max={today}
+                onChange={(event) => setDraftEnd(event.target.value)}
+                className="px-3 py-2.5 border border-[#ccc] rounded-admin bg-white text-ink focus:outline-none focus:border-accent"
+                required
+              />
+            </label>
+            <Button type="submit">検索</Button>
+          </form>
+          {rangeError ? <p className={`m-0 ${errorBoxClass}`}>{rangeError}</p> : null}
           <p className="m-0 text-sm text-muted">
             期間: {dateRange.startDate} 〜 {dateRange.endDate}
           </p>
